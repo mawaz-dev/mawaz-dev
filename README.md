@@ -33,6 +33,13 @@ LiDAR-based mapping and autonomous navigation with Nav2, voice-controlled destin
 
 `ROS 2` · `Nav2` · `Raspberry Pi` · `React` · `Firebase`
 
+### [SentinelLab — Explainable Cybersecurity Anomaly Detection](https://github.com/mawaz-dev/mawaz-dev/tree/main/projects/sentinellab)
+**Original defensive security analytics prototype · December 2026**
+
+Offline Python tool that flags suspicious login sequences using transparent risk signals, evidence windows and JSON reports. Includes synthetic sample data and automated tests. Heuristic baseline, not a trained ML model.
+
+`Python` · `Cybersecurity` · `Anomaly Detection` · `Explainable Analytics`
+
 ### Other portfolio repositories
 
 | Project | Overview | Technologies |
